@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fluid Nodes Minecraft Hosting</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Fluid Nodes</div>
+    <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
+    <ul>
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <header>
+    <div class="hero">
+      <h1>Premium Minecraft Server Hosting</h1>
+      <p>Lightning-fast, reliable, and affordable servers for players & communities.</p>
+      <a href="#plans" class="cta">See Plans</a>
+    </div>
+  </header>
+  <section id="features" class="features">
+    <h2>Features</h2>
+    <div class="features-list">
+      <div class="feature-card">
+        <span>⚡</span>
+        <h3>Instant Setup</h3>
+        <p>Your server is live within seconds of ordering.</p>
+      </div>
+      <div class="feature-card">
+        <span>🔒</span>
+        <h3>DDoS Protection</h3>
+        <p>Keep your gameplay safe from attacks.</p>
+      </div>
+      <div class="feature-card">
+        <span>🛠️</span>
+        <h3>Control Panel</h3>
+        <p>Easy management with a modern dashboard.</p>
+      </div>
+      <div class="feature-card">
+        <span>🌐</span>
+        <h3>Global Locations</h3>
+        <p>Low latency servers close to you.</p>
+      </div>
+      <div class="feature-card">
+        <span>💬</span>
+        <h3>24/7 Support</h3>
+        <p>Real people, always ready to help.</p>
+      </div>
+      <div class="feature-card">
+        <span>💸</span>
+        <h3>Affordable Pricing</h3>
+        <p>Plans for every budget.</p>
+      </div>
+    </div>
+  </section>
+  <section id="plans" class="plans">
+    <h2>Plans & Pricing</h2>
+    <div class="plan-cards">
+      <div class="plan-card">
+        <h3>Basic</h3>
+        <p>1GB RAM, 10 Players</p>
+        <p class="price">$3<span>/month</span></p>
+        <button onclick="order('Basic')">Order</button>
+      </div>
+      <div class="plan-card featured">
+        <h3>Standard</h3>
+        <p>2GB RAM, 25 Players</p>
+        <p class="price">$7<span>/month</span></p>
+        <button onclick="order('Standard')">Order</button>
+      </div>
+      <div class="plan-card">
+        <h3>Premium</h3>
+        <p>4GB RAM, 50 Players</p>
+        <p class="price">$12<span>/month</span></p>
+        <button onclick="order('Premium')">Order</button>
+      </div>
+    </div>
+  </section>
+  <section id="testimonials" class="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial-cards">
+      <div class="testimonial-card">
+        <p>"Fluid Nodes made launching my Minecraft community a breeze. Super fast and reliable!"</p>
+        <span>- Alex G.</span>
+      </div>
+      <div class="testimonial-card">
+        <p>"The support team is always there when I need them. Best host I've used!"</p>
+        <span>- Jamie L.</span>
+      </div>
+      <div class="testimonial-card">
+        <p>"Affordable and powerful. My server never lags even with lots of plugins."</p>
+        <span>- Priya S.</span>
+      </div>
+    </div>
+  </section>
+  <section id="faq" class="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3 onclick="toggleFAQ(this)">How fast is server setup?</h3>
+        <p>Servers are set up instantly after payment. You'll get your dashboard login automatically.</p>
+      </div>
+      <div class="faq-item">
+        <h3 onclick="toggleFAQ(this)">Can I upgrade my plan later?</h3>
+        <p>Absolutely! You can upgrade or downgrade at any time from the control panel.</p>
+      </div>
+      <div class="faq-item">
+        <h3 onclick="toggleFAQ(this)">Do you support modpacks/plugins?</h3>
+        <p>Yes, we support all popular modpacks and plugins. Just upload or select them from the panel.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="contact">
+    <h2>Contact & Support</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <div id="formMsg"></div>
+  </section>
+  <footer>
+    &copy; 2025 Fluid Nodes. All rights reserved.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
